@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520">
+    <rect x="20" y="20" width="720" height="480" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="40" y="60" font-family="Arial" font-size="24" fill="#0f172a">Prueba de Visualizacion SVG - DOM y Java 2D</text>
+    <line x1="40" y1="76" x2="720" y2="76" stroke="slategray" stroke-width="2"/>
+
+    <rect x="50" y="95" width="180" height="95" fill="lightblue" stroke="navy" stroke-width="3"/>
+    <rect x="170" y="135" width="110" height="75" fill="#fde68a" stroke="darkorange" stroke-width="4"/>
+
+    <circle cx="390" cy="145" r="55" fill="orange" stroke="black" stroke-width="2"/>
+    <circle cx="435" cy="165" r="32" fill="#93c5fd" stroke="darkblue" stroke-width="5"/>
+
+    <ellipse cx="610" cy="145" rx="95" ry="42" fill="lightgreen" stroke="green" stroke-width="2"/>
+    <ellipse cx="610" cy="245" rx="50" ry="30" fill="#fbcfe8" stroke="crimson" stroke-width="3"/>
+
+    <g stroke-width="4">
+        <line x1="50" y1="260" x2="260" y2="330" stroke="red"/>
+        <line x1="50" y1="330" x2="260" y2="260" stroke="#0d9488" stroke-width="6"/>
+    </g>
+
+    <polyline points="310,330 365,255 420,330 475,255 530,330" fill="none" stroke="blue" stroke-width="3"/>
+    <polyline points="570,380 630,305 690,380 655,415" fill="khaki" stroke="purple" stroke-width="4"/>
+
+    <text x="50" y="410" font-family="Serif" font-size="20" fill="darkred">Elementos: line, circle, polyline, rect, ellipse, text</text>
+    <text x="50" y="455" font-family="Monospace" font-size="16" fill="#1e40af">Orden de superposicion, grupos g y atributos de estilo</text>
+</svg>
